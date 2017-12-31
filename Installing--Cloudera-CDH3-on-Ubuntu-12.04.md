@@ -9,7 +9,7 @@ trying this to install python2.6
 
     Run below command to add PPA to your repository
 
-    sudo add-apt-repository ppa:fkrull/deadsnakes
+    sudo add-apt-repository ppa:deadsnakes
 
     Then you can update your repository and install Python 2.6
 
